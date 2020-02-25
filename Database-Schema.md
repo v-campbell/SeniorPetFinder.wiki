@@ -11,9 +11,9 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 
 ### pets
 
@@ -31,8 +31,8 @@
 | created_at | datetime  | not null               |
 | updated_at | datetime  | not null               |
 
-* source_id references sources
-* index on source_id
+* `source_id` references sources
+* index on `source_id`
 
 ### saved searches
 
@@ -48,8 +48,8 @@
 | created_at          | datetime  | not null                        |
 | updated_at          | datetime  | not null                        |
 
-* user_id references sources
-* index on user_id
+* `user_id` references sources
+* index on `user_id`
 
 ### favorited pets
 
@@ -61,19 +61,19 @@
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
 
-* user_id references users
-* pet_id references pets
-* index on [:user_id, :pet_id], unique: true
+* `user_id` references users
+* `pet_id` references pets
+* index on [`:user_id`, `:pet_id`], unique: true
 
 ### sources
 
 | Column     | Data Type | Validations and Notes          |
 |------------|-----------|--------------------------------|
 | id         | integer   | not null (primary key)         |
-| Name       | string    | not null                       |
-| Address    | string    | not null                       |
-| Email      | string    | not null, uniqueness (indexed) |
+| name       | string    | not null                       |
+| address    | string    | not null                       |
+| email      | string    | not null, uniqueness (indexed) |
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
 
-* index on email, unique: true
+* index on `email`, unique: true
