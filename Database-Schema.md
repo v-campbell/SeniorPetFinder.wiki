@@ -49,3 +49,16 @@
 | id      | integer   | presence (primary key)          |
 | user_id | integer   | presence (foreign_key, indexed) |
 | pet_id  | integer   | presence (foreign_key, indexed) |
+| created_at | datetime  | presence                       |
+| updated_at | datetime  | presence                       |
+
+### sources
+
+| Column     | Data Type | Validations and Notes          |
+|------------|-----------|--------------------------------|
+| id         | integer   | presence (primary key)         |
+| Name       | string    | presence                       |
+| Address    | string    | presence                       |
+| Email      | string    | presence, uniqueness (indexed) |
+| created_at | datetime  | presence                       |
+| updated_at | datetime  | presence                       |
