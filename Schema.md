@@ -1,3 +1,5 @@
+### users
+
 | Column          | Data Type | Validations and Notes          |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | presence (primary key)         |
