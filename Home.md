@@ -1,6 +1,6 @@
 Welcome to the OldPetFinder-App wiki!
 
-## OldPetFinder Project Documents
+## SeniorPetFinder Project Documents
 
 * MVP List
 * [Database Schema](https://github.com/v-campbell/OldPetFinder-App/wiki/Schema)
