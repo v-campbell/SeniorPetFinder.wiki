@@ -3,7 +3,7 @@ Welcome to the OldPetFinder-App wiki!
 ## OldPetFinder Project Documents
 
 * MVP List
-* Database Schema
+* [Database Schema](https://github.com/v-campbell/OldPetFinder-App/wiki/Schema)
 * Sample State
 * Frontend Routes
 * Backend Routes
