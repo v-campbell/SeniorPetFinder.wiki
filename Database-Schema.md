@@ -11,3 +11,19 @@
 | session_token   | string    | presence, uniqueness (indexed) |
 | created_at      | datetime  | presence                       |
 | updated_at      | datetime  | presence                       |
+
+### pets
+
+| Column     | Data Type | Validations and Notes  |
+|------------|-----------|------------------------|
+| id         | integer   | presence (primary key) |
+| Name       | string    | presence               |
+| Breed      | string    | presence               |
+| Location   | string    | presence               |
+| Age        | integer   | presence               |
+| Sex        | char      | presence (M or F)      |
+| Size       | char      | presence (S, M, L)     |
+| About      | text      | presence               |
+| source_id  | integer   | presence               |
+| created_at | datetime  | presence               |
+| updated_at | datetime  | presence               |
