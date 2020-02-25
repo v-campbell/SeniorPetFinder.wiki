@@ -1,16 +1,15 @@
 ### users
-
 | Column          | Data Type | Validations and Notes          |
 |-----------------|-----------|--------------------------------|
-| id              | integer   | presence (primary key)         |
-| email           | string    | presence, uniqueness (indexed) |
-| first_name      | string    | presence                       |
-| last_name       | string    | presence                       |
-| zip_code        | integer   | presence                       |
-| password_digest | string    | presence                       |
-| session_token   | string    | presence, uniqueness (indexed) |
-| created_at      | datetime  | presence                       |
-| updated_at      | datetime  | presence                       |
+| id              | integer   | not null (primary key)         |
+| email           | string    | not null, uniqueness (indexed) |
+| first_name      | string    | not null                       |
+| last_name       | string    | not null                       |
+| zip_code        | integer   | not null                       |
+| password_digest | string    | not null                       |
+| session_token   | string    | not null, uniqueness (indexed) |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
 
 * index on username, unique: true
 * index on email, unique: true
@@ -20,17 +19,17 @@
 
 | Column     | Data Type | Validations and Notes  |
 |------------|-----------|------------------------|
-| id         | integer   | presence (primary key) |
-| Name       | string    | presence               |
-| Breed      | string    | presence               |
-| Location   | string    | presence               |
-| Age        | integer   | presence               |
-| Sex        | char      | presence (M or F)      |
-| Size       | char      | presence (S, M, L)     |
-| About      | text      | presence               |
-| source_id  | integer   | presence (foreign_key, indexed)|
-| created_at | datetime  | presence               |
-| updated_at | datetime  | presence               |
+| id         | integer   | not null (primary key) |
+| Name       | string    | not null               |
+| Breed      | string    | not null               |
+| Location   | string    | not null               |
+| Age        | integer   | not null               |
+| Sex        | char      | not null (M or F)      |
+| Size       | char      | not null (S, M, L)     |
+| About      | text      | not null               |
+| source_id  | integer   | not null (foreign_key, indexed)|
+| created_at | datetime  | not null               |
+| updated_at | datetime  | not null               |
 
 * source_id references sources
 * index on source_id
@@ -39,15 +38,15 @@
 
 | Column              | Data Type | Validations and Notes           |
 |---------------------|-----------|---------------------------------|
-| id                  | integer   | presence (primary key)          |
-| Name                | string    | presence                        |
-| Location Preference | string    | presence                        |
-| Size Preference     | char      | presence (S, M, L)              |
-| Age Preference      | integer   | presence                        |
-| Gender Preference   | char      | presence (M or F)               |
-| user_id             | integer   | presence (foreign_key, indexed) |
-| created_at          | datetime  | presence                        |
-| updated_at          | datetime  | presence                        |
+| id                  | integer   | not null (primary key)          |
+| Name                | string    | not null                        |
+| Location Preference | string    | not null                        |
+| Size Preference     | char      | not null (S, M, L)              |
+| Age Preference      | integer   | not null                        |
+| Gender Preference   | char      | not null (M or F)               |
+| user_id             | integer   | not null (foreign_key, indexed) |
+| created_at          | datetime  | not null                        |
+| updated_at          | datetime  | not null                        |
 
 * user_id references sources
 * index on user_id
@@ -56,11 +55,11 @@
 
 | Column  | Data Type | Validations and Notes           |
 |---------|-----------|---------------------------------|
-| id      | integer   | presence (primary key)          |
-| user_id | integer   | presence (foreign_key, indexed) |
-| pet_id  | integer   | presence (foreign_key, indexed) |
-| created_at | datetime  | presence                       |
-| updated_at | datetime  | presence                       |
+| id      | integer   | not null (primary key)          |
+| user_id | integer   | not null (foreign_key, indexed) |
+| pet_id  | integer   | not null (foreign_key, indexed) |
+| created_at | datetime  | not null                       |
+| updated_at | datetime  | not null                       |
 
 * user_id references users
 * pet_id references pets
@@ -70,11 +69,11 @@
 
 | Column     | Data Type | Validations and Notes          |
 |------------|-----------|--------------------------------|
-| id         | integer   | presence (primary key)         |
-| Name       | string    | presence                       |
-| Address    | string    | presence                       |
-| Email      | string    | presence, uniqueness (indexed) |
-| created_at | datetime  | presence                       |
-| updated_at | datetime  | presence                       |
+| id         | integer   | not null (primary key)         |
+| Name       | string    | not null                       |
+| Address    | string    | not null                       |
+| Email      | string    | not null, uniqueness (indexed) |
+| created_at | datetime  | not null                       |
+| updated_at | datetime  | not null                       |
 
 * index on email, unique: true
