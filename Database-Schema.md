@@ -12,6 +12,10 @@
 | created_at      | datetime  | presence                       |
 | updated_at      | datetime  | presence                       |
 
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+
 ### pets
 
 | Column     | Data Type | Validations and Notes  |
@@ -28,6 +32,9 @@
 | created_at | datetime  | presence               |
 | updated_at | datetime  | presence               |
 
+* source_id references sources
+* index on source_id
+
 ### saved searches
 
 | Column              | Data Type | Validations and Notes           |
@@ -42,6 +49,9 @@
 | created_at          | datetime  | presence                        |
 | updated_at          | datetime  | presence                        |
 
+* user_id references sources
+* index on user_id
+
 ### favorited pets
 
 | Column  | Data Type | Validations and Notes           |
@@ -51,6 +61,10 @@
 | pet_id  | integer   | presence (foreign_key, indexed) |
 | created_at | datetime  | presence                       |
 | updated_at | datetime  | presence                       |
+
+* user_id references users
+* pet_id references pets
+* index on [:user_id, :pet_id], unique: true
 
 ### sources
 
