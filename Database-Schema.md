@@ -41,3 +41,11 @@
 | user_id             | integer   | presence (foreign_key, indexed) |
 | created_at          | datetime  | presence                        |
 | updated_at          | datetime  | presence                        |
+
+### favorited pets
+
+| Column  | Data Type | Validations and Notes           |
+|---------|-----------|---------------------------------|
+| id      | integer   | presence (primary key)          |
+| user_id | integer   | presence (foreign_key, indexed) |
+| pet_id  | integer   | presence (foreign_key, indexed) |
