@@ -24,6 +24,20 @@
 | Sex        | char      | presence (M or F)      |
 | Size       | char      | presence (S, M, L)     |
 | About      | text      | presence               |
-| source_id  | integer   | presence               |
+| source_id  | integer   | presence (foreign_key, indexed)|
 | created_at | datetime  | presence               |
 | updated_at | datetime  | presence               |
+
+### saved searches
+
+| Column              | Data Type | Validations and Notes           |
+|---------------------|-----------|---------------------------------|
+| id                  | integer   | presence (primary key)          |
+| Name                | string    | presence                        |
+| Location Preference | string    | presence                        |
+| Size Preference     | char      | presence (S, M, L)              |
+| Age Preference      | integer   | presence                        |
+| Gender Preference   | char      | presence (M or F)               |
+| user_id             | integer   | presence (foreign_key, indexed) |
+| created_at          | datetime  | presence                        |
+| updated_at          | datetime  | presence                        |
