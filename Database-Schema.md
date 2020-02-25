@@ -76,3 +76,5 @@
 | Email      | string    | presence, uniqueness (indexed) |
 | created_at | datetime  | presence                       |
 | updated_at | datetime  | presence                       |
+
+* index on email, unique: true
