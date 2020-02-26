@@ -2,9 +2,9 @@
 | Column          | Data Type | Validations and Notes          |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null (primary key)         |
-| email           | string    | not null, uniqueness (indexed) |
 | first_name      | string    | not null                       |
 | last_name       | string    | not null                       |
+| email           | string    | not null, uniqueness (indexed) |
 | zip_code        | integer   | not null                       |
 | password_digest | string    | not null                       |
 | session_token   | string    | not null, uniqueness (indexed) |
