@@ -4,6 +4,7 @@
 | id              | integer   | not null (primary key)         |
 | first_name      | string    | not null                       |
 | last_name       | string    | not null                       |
+| username           | string    | not null, uniqueness (indexed) |
 | email           | string    | not null, uniqueness (indexed) |
 | zip_code        | integer   | not null                       |
 | password_digest | string    | not null                       |
@@ -20,13 +21,13 @@
 | Column     | Data Type | Validations and Notes  |
 |------------|-----------|------------------------|
 | id         | integer   | not null (primary key) |
-| Name       | string    | not null               |
-| Breed      | string    | not null               |
-| Location   | string    | not null               |
-| Age        | integer   | not null               |
-| Sex        | char      | not null (M or F)      |
-| Size       | char      | not null (S, M, L)     |
-| About      | text      | not null               |
+| name       | string    | not null               |
+| breed      | string    | not null               |
+| location   | string    | not null               |
+| age        | integer   | not null               |
+| sex        | char      | not null (M or F)      |
+| size       | char      | not null (S, M, L)     |
+| about      | text      | not null               |
 | source_id  | integer   | not null (foreign_key, indexed)|
 | created_at | datetime  | not null               |
 | updated_at | datetime  | not null               |
@@ -39,11 +40,11 @@
 | Column              | Data Type | Validations and Notes           |
 |---------------------|-----------|---------------------------------|
 | id                  | integer   | not null (primary key)          |
-| Name                | string    | not null                        |
-| Location Preference | string    | not null                        |
-| Size Preference     | char      | not null (S, M, L)              |
-| Age Preference      | integer   | not null                        |
-| Gender Preference   | char      | not null (M or F)               |
+| name                | string    | not null                        |
+| location_pref | string    | not null                        |
+| size_pref     | char      | not null (S, M, L)              |
+| age_pref      | integer   | not null                        |
+| gender_pref   | char      | not null (M or F)               |
 | user_id             | integer   | not null (foreign_key, indexed) |
 | created_at          | datetime  | not null                        |
 | updated_at          | datetime  | not null                        |
