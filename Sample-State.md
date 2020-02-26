@@ -26,7 +26,7 @@
         age: 15,  
         sex: F, 
         size: S,
-        about: ""
+        about: "Epi is spayed, good with kids and excellent at sleeping."
         source: 3
       },
       11: {
@@ -37,7 +37,7 @@
         age: 8,  
         sex: F, 
         size: L,
-        about: "",
+        about: "Nova is spayed, house-broken, prefers a home with other dogs and eats dinner at 6pm sharp.",
         source: 3
       }
     },
