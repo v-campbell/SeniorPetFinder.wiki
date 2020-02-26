@@ -35,23 +35,6 @@
 * `source_id` references sources
 * index on `source_id`
 
-### saved searches
-
-| Column              | Data Type | Validations and Notes           |
-|---------------------|-----------|---------------------------------|
-| id                  | integer   | not null (primary key)          |
-| name                | string    | not null                        |
-| location_pref | string    | not null                        |
-| size_pref     | char      | not null (S, M, L)              |
-| age_pref      | integer   | not null                        |
-| gender_pref   | char      | not null (M or F)               |
-| user_id             | integer   | not null (foreign_key, indexed) |
-| created_at          | datetime  | not null                        |
-| updated_at          | datetime  | not null                        |
-
-* `user_id` references sources
-* index on `user_id`
-
 ### favorited pets
 
 | Column  | Data Type | Validations and Notes           |
@@ -78,3 +61,20 @@
 | updated_at | datetime  | not null                       |
 
 * index on `email`, unique: true
+
+### saved searches - BONUS
+
+| Column              | Data Type | Validations and Notes           |
+|---------------------|-----------|---------------------------------|
+| id                  | integer   | not null (primary key)          |
+| name                | string    | not null                        |
+| location_pref | string    | not null                        |
+| size_pref     | char      | not null (S, M, L)              |
+| age_pref      | integer   | not null                        |
+| gender_pref   | char      | not null (M or F)               |
+| user_id             | integer   | not null (foreign_key, indexed) |
+| created_at          | datetime  | not null                        |
+| updated_at          | datetime  | not null                        |
+
+* `user_id` references sources
+* index on `user_id`
