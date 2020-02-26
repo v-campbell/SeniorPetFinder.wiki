@@ -1,54 +1,69 @@
 ```
 {
-entities: {
-users: {
-  1: {
-    id: 1,
-    username: 'jon123',
-    firstName: 'Jonathan',
-    lastName: 'Odom',
-    email: 'jonlovesdogs@gmail.com',
-  }
-  2: {
-    id: 2,
-    userName: 'olivia123',
-    firstName: 'Olivia',
-    lastName: 'Yoon',
-    emailAddress: 'olivialikessomedogs@gmail.com',
-  }
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        firstName: "Jonathan",
+        lastName: "Odom",
+        username: "john123",
+        email: "johnlovesdogs@gmail.com",
+        zip_code: "94563",
+      },
+      2: {
+        firstName: "Olivia",
+        lastName: "Yoon",
+        username: "olivia123",
+        email: "olivialikessomedogs@gmail.com",
+      }
+    },
+    pets: {
+      7: {
+        id: 7,
+        name: "Epi",
+        breed: "Jack Russell Terrier",    
+        location: "Walnut Creek, CA",
+        age: 15,  
+        sex: F, 
+        size: S,
+        about: ""
+        source: 3
+      },
+      11: {
+        id: 7,
+        name: "Nova",
+        breed: "Husky",    
+        location: "Oakland, CA",
+        age: 8,  
+        sex: F, 
+        size: L,
+        about: "",
+        source: 3
+      }
+    },
+    favoritedPets: {
+      1: {
+        userId: 1,
+        chirpId: 7,
+      },
+      2: {
+        likerId: 1,
+        chirpId: 7,
+      }
+    },
+    sources: {
+      3: {
+        name: Westport Humane Society,
+        address: 455 Post Rd E, Westport, CT,
+        email: info@cthumane.org,
+      }
+    },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password"]
+  },
+  session: { currentUserId: 2 }
 }
-pets: {
-  7: {
-    id: 1,
-    name: 'Nova',
-    breed: 'Husky'
-    location: 'Eugene, Oregon',
-    age: 9,
-    sex: 'F',
-    size: 'L',
-    about: 'Spayed, housebroken, loves baths',
-    source_id: 1
-  }
-}
-favoritedPets: {
-  1: {
-    user_id: 1,
-    pet_id: 7
-  }
-  3: {
-    user_id: 1,
-    pet_id: 7
-  }
-},
-ui: {
-   loading: true/false
-},
-errors: {
-login: ["Incorrect username/password combination"],
-reviewForm: ["Review title cannot be blank"],
-},
-session: { currentUserId: 1 }
-}
-
 ```
-
