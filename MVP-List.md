@@ -2,7 +2,7 @@
 
 ### 00. Hosting on Heroku
 ### 01. New user creation/login
-* Users can create an account, log in, and log out
+* User authentication (users can create an account, log in, and log out)
 * Logged-in users can "favorite" pets and view their list of favorited pets
 ### 02. Pet show pages
 * huh
