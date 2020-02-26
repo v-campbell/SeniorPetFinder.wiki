@@ -4,7 +4,7 @@ Welcome to the OldPetFinder-App wiki!
 
 * [MVP List](https://github.com/v-campbell/SeniorPetFinder/wiki/MVP-List)
 * [Database Schema](https://github.com/v-campbell/SeniorPetFinder/wiki/Database-Schema)
-* Sample State
+* [Sample State](https://github.com/v-campbell/SeniorPetFinder/wiki/Sample-State)
 * Frontend Routes
 * Backend Routes
 
