@@ -8,13 +8,14 @@
         lastName: "Odom",
         username: "john123",
         email: "johnlovesdogs@gmail.com",
-        zip_code: "94563",
+        zip_code: "98008"
       },
       2: {
         firstName: "Olivia",
         lastName: "Yoon",
         username: "olivia123",
         email: "olivialikessomedogs@gmail.com",
+        zip_code: "94016"
       }
     },
     pets: {
