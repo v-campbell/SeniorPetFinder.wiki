@@ -6,7 +6,6 @@
 | `last_name`       | string    | not null                       |
 | `username`           | string    | not null, uniqueness (indexed) |
 | `email`           | string    | not null, uniqueness (indexed) |
-| `zip_code`        | integer   | not null                       |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
@@ -19,18 +18,16 @@
 |------------|-----------|------------------------|
 | `id`         | integer   | not null (primary key) |
 | `name`       | string    | not null               |
+| `type`      | string    | not null               |
 | `breed`      | string    | not null               |
-| `location`   | string    | not null               |
 | `age`        | integer   | not null               |
 | `sex`        | char      | not null (M or F)      |
 | `size`       | char      | not null (S, M, L)     |
 | `about`      | text      | not null               |
-| `source_id`  | integer   | not null (foreign_key, indexed)|
+| `adopted_by`      | integer      |                |
 | created_at | datetime  | not null               |
 | updated_at | datetime  | not null               |
-
-* `source_id` references sources
-* index on `source_id`
+* `adopted_by` will point to a `user_id` if pet gets adopted 
 
 ### favorited pets
 
@@ -45,33 +42,3 @@
 * `user_id` references users
 * `pet_id` references pets
 * index on [`:user_id`, `:pet_id`], unique: true
-
-### sources
-
-| Column     | Data Type | Validations and Notes          |
-|------------|-----------|--------------------------------|
-| `id`         | integer   | not null (primary key)         |
-| `name`       | string    | not null                       |
-| `address`    | string    | not null                       |
-| `email`      | string    | not null, uniqueness (indexed) |
-| created_at | datetime  | not null                       |
-| updated_at | datetime  | not null                       |
-
-* index on `email`, unique: true
-
-### saved searches - BONUS
-
-| Column              | Data Type | Validations and Notes           |
-|---------------------|-----------|---------------------------------|
-| `id`                  | integer   | not null (primary key)          |
-| `name`                | string    | not null                        |
-| `location_pref` | string    | not null                        |
-| `size_pref`     | char      | not null (S, M, L)              |
-| `age_pref`      | integer   | not null                        |
-| `gender_pref`   | char      | not null (M or F)               |
-| `user_id`             | integer   | not null (foreign_key, indexed) |
-| created_at          | datetime  | not null                        |
-| updated_at          | datetime  | not null                        |
-
-* `user_id` references sources
-* index on `user_id`
