@@ -1,10 +1,10 @@
 ## Petfinder MVPs
 
 ### 1. Hosting on Heroku
-### 2. New user creation/login
-* User authentication (users can create an account, log in, and log out)
-* Logged-in users can "favorite" pets and view their list of favorited pets
-* Demo user
+### 2. User authentication
+* User can create an account, log in, and log out
+* Logged-in users can favorite pets, adopt pets, and view their unique lists of favorited pets and adopted pets
+* Demo user (has access to favorite pets and adopted pets)
 ### 3. Pet show and index pages
 * Picture
 * Info (`name`, `breed`, `location`, `age`, `sex`, `size`)
