@@ -52,13 +52,6 @@
         chirpId: 7,
       }
     },
-    sources: {
-      3: {
-        name: Westport Humane Society,
-        address: 455 Post Rd E, Westport, CT,
-        email: info@cthumane.org,
-      }
-    },
   ui: {
     loading: true/false
   },
