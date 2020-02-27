@@ -9,7 +9,7 @@
 * `POST` `/api/session` - log in
 * `DELETE` `/api/session` - log out
 ### `pets`
-* `GET` `/api/pets` - returns relevant pets (filtered by data/params) I also don't think I'll need this. Hm.
+* `GET` `/api/pets` - returns all pets
 * `GET` `/api/pets/:id` - returns a pet
 * `POST` `/api/pets` - creates a pet. Should I have this? Should I let the user put a pet up for adoption? :( This would mean I would also need a PATCH/DELETE pet. "Sounds complicated" - Ryan Mapa
 ### `favorites`
