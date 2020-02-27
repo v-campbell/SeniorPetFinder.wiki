@@ -10,7 +10,7 @@
 * Info (`name`, `breed`, `location`, `age`, `sex`, `size`)
 * About
 ### 03. Favorited pet dashboard
-* Displays a card for each of the logged-in user's favorited pets
+* Displays a card (picture, `name`) for each of the logged-in user's favorited pets
 * Each card, when clicked, redirects to the pet's show page
 ### 04. Search for pets
 * Users can search by type of pet, and refine their search based on age, size, gender or name 
