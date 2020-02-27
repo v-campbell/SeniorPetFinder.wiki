@@ -22,4 +22,6 @@ The following routes, defined in App, will render components between `NavBar` an
     * Info (`name`, `breed`, `location`, `age`, `sex`, `size`)
     * `About`
 * /users/:userId
-   * Is this where liked dogs might go?
+   * User profile page
+      * Adopted pets
+      * Favorited pets
