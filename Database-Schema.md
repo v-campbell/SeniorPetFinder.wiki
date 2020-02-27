@@ -29,7 +29,7 @@
 | updated_at | datetime  | not null               |
 * `adopted_by` will point to a `user_id` if pet gets adopted 
 
-### favorited pets
+### favorites (favorited pets)
 
 | Column  | Data Type | Validations and Notes           |
 |---------|-----------|---------------------------------|
