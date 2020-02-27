@@ -1,5 +1,3 @@
-## Petfinder MVPs
-
 ### 1. Hosting on Heroku (03/02/2020, 1 day)
 ### 2. User authentication (03/03/2020, 2 days)
 * User can create an account, log in, and log out
