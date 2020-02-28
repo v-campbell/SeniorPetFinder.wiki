@@ -1,7 +1,7 @@
 Our components are organized as follows:
 
 * Root
-   * App
+  * App
      * `NavBar`
      * `Main`
      * `Footer`
@@ -22,6 +22,6 @@ The following routes, defined in App, will render components between `NavBar` an
     * Info (`name`, `breed`, `location`, `age`, `sex`, `size`)
     * `About`
 * /users/:userId
-   * User profile page
+   * UserShow
       * Adopted pets
       * Favorited pets
