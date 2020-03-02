@@ -1,3 +1,5 @@
+SeniorPetFinder, a PetFinder clone, is a website that allows users to search for, view, favorite and adopt senior pets!
+
 ### 1. Hosting on Heroku (03/02/2020, 1 day)
 ### 2. User authentication (03/03/2020, 2 days)
 * User can create an account, log in, and log out
