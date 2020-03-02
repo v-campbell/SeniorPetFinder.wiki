@@ -1,4 +1,4 @@
-Welcome to the OldPetFinder-App wiki!
+Welcome to the SeniorPetFinder wiki!
 
 ## SeniorPetFinder Project Documents
 
