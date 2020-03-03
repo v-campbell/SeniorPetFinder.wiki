@@ -1,5 +1,7 @@
 Welcome to the SeniorPetFinder wiki!
 
+[SeniorPetFinder (Live)](https://www.aspca.org/sites/default/files/problems-older-dog_main.jpg)
+
 ## SeniorPetFinder Project Documents
 
 * [MVP List](https://github.com/v-campbell/SeniorPetFinder/wiki/MVP-List)
