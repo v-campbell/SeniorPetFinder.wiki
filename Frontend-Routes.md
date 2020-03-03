@@ -1,14 +1,14 @@
 Our components are organized as follows:
 
 * Root
-  * App
+  * `App`
      * `NavBar`
      * `Main`
      * `Footer`
 The following routes, defined in App, will render components between `NavBar` and `Footer`.
 
 * /
-  * Splash
+  * `Splash`
 * /login
   * `SessionForm`
 * /signup
@@ -17,11 +17,11 @@ The following routes, defined in App, will render components between `NavBar` an
   * `PetsIndex`
     * `PetsIndexItem`
 * /pets/:id
-  * PetsShow
+  * `PetsShow`
     * `Photos`
     * Info (`name`, `breed`, `location`, `age`, `sex`, `size`)
     * `About`
 * /users/:userId
-   * UserShow
-      * Adopted pets
-      * Favorited pets
+   * `UserShow`
+      * `Adopted` (pets)
+      * `Favorited` (pets)
