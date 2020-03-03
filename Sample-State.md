@@ -47,7 +47,8 @@
         userId: 1,
         petId: 11,
       }
-    },
+    }
+  },
   ui: {
     loading: true/false
   },
