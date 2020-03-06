@@ -1,6 +1,6 @@
 Welcome to the SeniorPetFinder wiki!
 
-[SeniorPetFinder (Live)](https://www.aspca.org/sites/default/files/problems-older-dog_main.jpg)
+[SeniorPetFinder (Live)](https://senior-pet-finder.herokuapp.com/)
 
 ## SeniorPetFinder Project Documents
 
