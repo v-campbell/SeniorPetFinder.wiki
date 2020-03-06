@@ -27,7 +27,7 @@
 | `adopted_by`      | integer      |                |
 | created_at | datetime  | not null               |
 | updated_at | datetime  | not null               |
-* `adopted_by` will point to a `user_id` if pet gets adopted 
+* `adopted_by` will point to an `owner_id` if pet gets adopted 
 
 ### favorites (favorited pets)
 
