@@ -18,7 +18,6 @@
 |------------|-----------|------------------------|
 | `id`         | integer   | not null (primary key) |
 | `name`       | string    | not null               |
-| `type`      | string    | not null               |
 | `breed`      | string    | not null               |
 | `age`        | integer   | not null               |
 | `sex`        | char      | not null (M or F)      |
