@@ -7,7 +7,7 @@ SeniorPetFinder, a PetFinder clone, is a website that allows users to search for
 * Demo user (has access to favorite pets and adopted pets)
 ### 3. Pet show and index pages (03/05/2020, 2 days)
 * Picture
-* Info (`name`, `breed`, `location`, `age`, `sex`, `size`)
+* Info (`name`, `breed`, `age`, `sex`, `size`)
 * `about`
 ### 4. Pet Adoption/Unapdoption (03/09/2020, 1 day)
 * A clickable button in the pet's show page to adopt, or even unadopt :(, a pet
